@@ -19,9 +19,9 @@ O objetivo é preencher a lacuna entre teoria de segurança e prática de desenv
 
 | Métrica | Valor |
 |---------|-------|
-| Livros publicados | 12 |
-| Total de capitulos | 216 |
-| Total de linhas | ~629.000+ |
+| Livros publicados | 13 |
+| Total de capitulos | 234 |
+| Total de linhas | ~650.000+ |
 | CVEs documentados | 450+ |
 | Linguagens | C++17/20, Python, Bash, YAML, Go, Assembly, JS/TS, CMake, GitHub Actions, Rust, WAT |
 | Idioma | Português (PT-BR) para texto, Inglês para código |
@@ -135,6 +135,14 @@ O objetivo é preencher a lacuna entre teoria de segurança e prática de desenv
 
 ---
 
+### 13. Manual de OSINT: do zero ao avancado
+
+> *OSINT etico e defensivo, metodo de investigacao, coleta de fontes abertas, correlacao, evidencias e compliance — 18 capitulos | ~20.000 linhas*
+
+[Leia online](docs/osint-manual/INDICE.md)
+
+---
+
 ## Para Quem Escrevo
 
 - **Desenvolvedores C++** que querem código seguro por design
@@ -177,7 +185,10 @@ DevSecurity/
 │   ├── cmake-book/     # Livro 7: CMake (CMake + C/C++)
 │   ├── github-actions/ # Livro 8: GitHub Actions (YAML/Bash)
 │   ├── wasm/           # Livro 9: WebAssembly (Rust/C++/WAT)
-│   └── authz/          # Livro 10: Auth/AuthZ
+│   ├── authz/          # Livro 10: Auth/AuthZ
+│   ├── ai-from-scratch/ # Livro 11: IA do Zero (C++/Rust/Fortran)
+│   ├── sql-advanced/   # Livro 12: SQL Avancado
+│   └── osint-manual/   # Livro 13: Manual de OSINT (etico/defensivo)
 ├── epub/               # Versões EPUB dos livros
 ├── openspec/           # SDD artifacts
 └── scripts/            # Scripts auxiliares

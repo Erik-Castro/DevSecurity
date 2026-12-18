@@ -16,9 +16,9 @@ O objetivo é preencher a lacuna entre teoria de segurança e prática de desenv
 
 | Métrica | Valor |
 |---------|-------|
-| Livros publicados | 10 |
-| Total de capítulos | 180 |
-| Total de linhas | ~527.000+ |
+| Livros publicados | 13 |
+| Total de capítulos | 234 |
+| Total de linhas | ~650.000+ |
 | CVEs documentados | 420+ |
 | Linguagens | C++17/20, Python, Bash, YAML, Go, Assembly, Rust, JS/TS, CMake, WebAssembly |
 | Idioma | Português (PT-BR) para texto, Inglês para código |
@@ -112,6 +112,21 @@ O objetivo é preencher a lacuna entre teoria de segurança e prática de desenv
 
 ### 10. [Autenticação, Autorização e Controle de Acesso](authz/00-prefacio.md)
 > *OAuth, OIDC, SSO, RBAC, ABAC, WebAuthn, Caso Misantropi4 — 18 capítulos | ~49.500 linhas*
+
+---
+
+### 11. [IA do Zero: ML em C++, Fortran e Rust](ai-from-scratch/00-prefacio.md)
+> *Perceptron, MLP, CNN, RNN, LSTM, Transformer, GANs — do zero — 18 capítulos | ~52.000 linhas*
+
+---
+
+### 12. [SQL Avancado e Seguranca](sql-advanced/00-prefacio.md)
+> *SQL Injection, Blind Injection, NoSQL, Transactions, Indices, Hardening — 18 capítulos | ~50.000 linhas*
+
+---
+
+### 13. [Manual de OSINT: do zero ao avancado](osint-manual/00-prefacio.md)
+> *OSINT etico, metodologia, OPSEC, coleta de fontes abertas, correlacao, evidencias e compliance — 18 capítulos | ~20.000 linhas*
 
 ---
 

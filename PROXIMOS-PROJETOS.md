@@ -59,6 +59,10 @@ title: "Próximos Projetos"
 - **18 capitulos** | ~50.000 linhas | **PostgreSQL, MySQL, SQLite**
 - [Indice](docs/sql-advanced/INDICE.md)
 
+### Livro 13: Manual de OSINT: do zero ao avancado (CONCLUÍDO)
+- **18 capitulos** | ~20.000 linhas | **OSINT etico/defensivo, Markdown, Bash, Python**
+- [Indice](docs/osint-manual/INDICE.md)
+
 ---
 
 ## Backlog de Livros Planejados
@@ -101,12 +105,12 @@ title: "Próximos Projetos"
 ## Progresso Geral
 
 ```
-Total planejado: 22 livros
-Concluidos: 12 (55%)
+Total planejado: 23 livros
+Concluidos: 13 (56%)
 Em andamento: 0
 Planejados: 10
 
-Linhas escritas: ~629.700
+Linhas escritas: ~650.000
 ```
 
 ---
@@ -128,9 +132,10 @@ DevSecurity/
 │   ├── cmake-book/     # Livro 7: CMake
 │   ├── github-actions/ # Livro 8: GitHub Actions
 │   ├── wasm/           # Livro 9: WebAssembly
-│   └── authz/       # Livro 10: Auth/AuthZ
-│   └── ai-from-scratch/ # Livro 11: IA do Zero (C++/Rust/Fortran)
-│   └── sql-advanced/  # Livro 12: SQL Avancado
+│   ├── authz/       # Livro 10: Auth/AuthZ
+│   ├── ai-from-scratch/ # Livro 11: IA do Zero (C++/Rust/Fortran)
+│   ├── sql-advanced/  # Livro 12: SQL Avancado
+│   └── osint-manual/  # Livro 13: Manual de OSINT (etico/defensivo)
 ├── epub/               # Versões EPUB
 ├── openspec/           # SDD artifacts
 └── scripts/            # Scripts auxiliares
